@@ -21,13 +21,18 @@ PLAY_CMD = "bash ~/.claude/scripts/play-sound.sh"
 
 
 def _hook_block(event_name: str) -> dict:
-    """生成 hooks.json 风格的 hook 块。"""
+    """生成 hooks.json 风格的 hook 块。
+
+    注意: 不要往 hook 对象里塞自定义字段。Claude Code 的 settings schema
+    对 hook 对象是 additionalProperties:false,非法字段会导致整条 hook 在
+    Claude Code 重新序列化 settings.json 时被丢弃(表现为重启后注册项消失)。
+    本程序通过 command 字符串(PLAY_CMD)来识别自己的 hook。
+    """
     block: dict = {
         "hooks": [
             {
                 "type": "command",
                 "command": f"{PLAY_CMD} {event_name}",
-                "_managed_by": HOOK_MARKER,
             }
         ]
     }
