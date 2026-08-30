@@ -1,5 +1,7 @@
 # Claude Code 音效管理器
 
+[English](README.en.md)
+
 给 Claude Code 加事件音效的 Windows 桌面小工具。
 
 通过 Claude Code 的 hooks 机制,在会话启动、任务完成、等待输入、工具调用等时刻播放自定义音效。
