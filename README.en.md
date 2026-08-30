@@ -1,10 +1,23 @@
+<div align="center">
+
 # Claude Code Sound Manager
 
-A Windows desktop utility that adds event sounds to Claude Code.
-
-Through Claude Code's hooks mechanism, it plays custom sounds on session start, task completion, input waiting, tool calls and more.
-
 [中文](README.md)
+
+**A Windows desktop utility that adds event sounds to Claude Code.** Via the hooks mechanism, it plays custom sounds on session start, task completion, input waiting, tool calls and more.
+
+<sub>// One-click install · Per-event toggles · Replaceable sounds · Single-file exe</sub>
+
+<br />
+
+![Python](https://img.shields.io/badge/Python-tkinter-3776ab?logo=python&logoColor=white)
+![Platform](https://img.shields.io/badge/Windows-ClaudeSounds-0078d4?logo=windows&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-hooks-d97757)
+![License](https://img.shields.io/badge/License-MIT-green)
+
+</div>
+
+---
 
 ## Features
 

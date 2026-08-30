@@ -1,10 +1,23 @@
+<div align="center">
+
 # Claude Code 音效管理器
 
 [English](README.en.md)
 
-给 Claude Code 加事件音效的 Windows 桌面小工具。
+**给 Claude Code 加事件音效的 Windows 桌面小工具。** 通过 hooks 机制，在会话启动、任务完成、等待输入、工具调用等时刻播放自定义音效。
 
-通过 Claude Code 的 hooks 机制,在会话启动、任务完成、等待输入、工具调用等时刻播放自定义音效。
+<sub>// 一键安装 · 6 事件独立开关 · 音效可替换 · 单文件 exe</sub>
+
+<br />
+
+![Python](https://img.shields.io/badge/Python-tkinter-3776ab?logo=python&logoColor=white)
+![Platform](https://img.shields.io/badge/Windows-ClaudeSounds-0078d4?logo=windows&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-hooks-d97757)
+![License](https://img.shields.io/badge/License-MIT-green)
+
+</div>
+
+---
 
 ## 功能
 
